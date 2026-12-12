@@ -1,8 +1,14 @@
 # Evolution API 2.3.7 - two fixes for silent message loss
 
+> **Update (2026-12-12):** Fix 1 is now included upstream in Evolution API
+> **v2.3.8** (official release, with a more complete version of the same ack).
+> If you can upgrade to 2.3.8, you only need **Fix 2**, which is not in 2.3.8.
+> A 2.3.8-based version of this repo (Fix 2 only) is being prepared and will be
+> published here once it has run in production.
+
 Two patches for Evolution API **2.3.7** (Baileys 7.0.0-rc.9). Both bugs make an
 instance look healthy while it stops receiving messages. Both patches have been
-running in production since November/December 2026.
+running in production: Fix 1 since November 2026, Fix 2 since 2026-12-12.
 
 If you can't upgrade (2.4.x requires license activation), this gets you a
 patched image in about a minute, built on top of the official
