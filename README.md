@@ -8,6 +8,20 @@ Running in production on v2.3.8 since 2026-12-12 (one account in ~50 groups):
 0 `rate-overlimit` since then, group messages arriving normally, and it came
 back on its own after a server reboot.
 
+## Which version do I need?
+
+| Your Evolution API | Use | What it includes |
+|---|---|---|
+| **v2.3.8** | Tag [`for-2.3.8`](https://github.com/ArmandoRafaelGarcia/evolution-api-groups-429-fix/tree/for-2.3.8) (this page) | The groups fix (2.3.8 already fixes the "deaf every night" bug, #2778) |
+| **v2.3.7**, if you can't upgrade | Tag [`for-2.3.7`](https://github.com/ArmandoRafaelGarcia/evolution-api-groups-429-fix/tree/for-2.3.7) | Both fixes for 2.3.7: the groups fix + the "deaf every night" fix (#2778) |
+
+Both versions run (or ran) in production: 2.3.7 from November to 2026-12-12,
+2.3.8 since 2026-12-12.
+
+To get a specific version:
+
+    git clone --branch for-2.3.7 https://github.com/ArmandoRafaelGarcia/evolution-api-groups-429-fix.git
+
 ## Upstream status
 
 - **Accepted upstream:** the same fix was merged into Evolution's `develop`
@@ -63,9 +77,10 @@ It must print `1`.
 
 ## Still on 2.3.7?
 
-Upgrade to v2.3.8 first: it fixes the other "silent" bug (instance goes deaf
-every night, issue #2778). The earlier version of this repo, with both fixes
-for 2.3.7, is in the history (commit `cfe64a6`).
+If you can, upgrade to v2.3.8: it fixes the other "silent" bug (instance goes
+deaf every night, issue #2778) officially. If you can't, use the tag
+[`for-2.3.7`](https://github.com/ArmandoRafaelGarcia/evolution-api-groups-429-fix/tree/for-2.3.7),
+which patches both bugs on 2.3.7.
 
 ## Files
 
